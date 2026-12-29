@@ -17,6 +17,6 @@ cat > "$APP/Contents/Info.plist" <<'P'
 <key>LSUIElement</key><true/>
 </dict></plist>
 P
-swiftc -O -parse-as-library -swift-version 5 KeyGlow.swift -o "$APP/Contents/MacOS/KeyGlow"
+swiftc -O -target arm64-apple-macosx14.0 -parse-as-library -swift-version 5 KeyGlow.swift -o "$APP/Contents/MacOS/KeyGlow"
 codesign --force --sign - "$APP"
 echo "Built $PWD/$APP"

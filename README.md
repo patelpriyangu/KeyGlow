@@ -12,13 +12,23 @@ macOS can adjust the keyboard light by itself, but it can leave the keys lit in 
 
 ## Requirements
 
-- A MacBook with a backlit keyboard and a light sensor
+- A MacBook with Apple silicon (M1 or later), a backlit keyboard and a light sensor
 - macOS 14 or later
-- Xcode or its Command Line Tools, to build it
 
 Tested only on a 14-inch MacBook Pro (M1 Pro, 2021) with macOS 27.0.1. Other models may not work.
 
-## Build and run
+## Install
+
+1. Download `KeyGlow.dmg` from the [latest release](https://github.com/patelpriyangu/KeyGlow/releases/latest).
+2. Open it and drag KeyGlow into Applications.
+3. Open KeyGlow from Applications.
+
+> [!WARNING]
+> **macOS will show a security warning the first time you open KeyGlow.** The app isn't signed with a paid Apple Developer ID or notarised, so Apple has not checked it. If you're happy to run it, close the warning, go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. If you'd rather not, read the code and build it yourself, as below.
+
+## Build it yourself
+
+You need Xcode or its Command Line Tools.
 
 ```bash
 git clone https://github.com/patelpriyangu/KeyGlow.git
@@ -27,7 +37,7 @@ cd KeyGlow
 open KeyGlow.app
 ```
 
-To keep it, drag `KeyGlow.app` into your Applications folder.
+To keep it, drag `KeyGlow.app` into your Applications folder. To make the DMG, run `./make-dmg.sh`.
 
 ## Use
 
