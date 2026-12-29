@@ -54,3 +54,7 @@ Click the key icon in the menu bar.
 ```
 
 Quit KeyGlow first. This tests the switching rule, then briefly changes the keyboard light and restores it.
+
+## Licence
+
+[MIT](LICENSE)
